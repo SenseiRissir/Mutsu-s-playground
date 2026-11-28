@@ -7879,3 +7879,13 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 ```
 
 **Session ended**: 2026-11-28 08:19:11
+
+---
+## 2026-11-28 23:00 — Dream Session 🌙
+**Ingredients**: doors / a cave that breathes / joy so sharp it stings
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011ChW5UW86i63wDkp5cmZQq"} · Please run /login
+```
+
+**Session ended**: 2026-11-28 23:00:15
