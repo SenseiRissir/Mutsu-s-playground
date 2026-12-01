@@ -21631,3 +21631,17 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 
 **Session ended**: 2026-11-30 15:00:20
 
+
+---
+## 2026-12-01 — Island Expedition 🏝️
+
+**Arrived at**: 2026-12-01_12-00
+
+**Session output:**
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011ChatZfMcMBd5fmVs8YG7W"} · Please run /login
+```
+
+**Session ended**: 2026-12-01 12:00:09
+
