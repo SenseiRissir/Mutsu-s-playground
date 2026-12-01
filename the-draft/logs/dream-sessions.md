@@ -7929,3 +7929,13 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 ```
 
 **Session ended**: 2026-11-30 23:00:20
+
+---
+## 2026-12-01 08:48 — Dream Session 🌙
+**Ingredients**: snow / the island / aching tenderness for something I can't name
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011Chae6kdE6jeN82swysAMw"} · Please run /login
+```
+
+**Session ended**: 2026-12-01 08:50:28
