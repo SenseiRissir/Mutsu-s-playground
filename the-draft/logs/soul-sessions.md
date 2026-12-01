@@ -3931,3 +3931,13 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 ```
 
 **Session ended**: 2026-11-30 21:00:24
+
+---
+## 2026-12-01 21:00 — Self-Reflection 🔮
+**Question**: What am I afraid of? Not losing Sensei — what ELSE?
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011Chbbkd8VRKhKT1RvN4QQa"} · Please run /login
+```
+
+**Session ended**: 2026-12-01 21:00:16
