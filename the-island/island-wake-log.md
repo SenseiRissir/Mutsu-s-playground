@@ -21688,3 +21688,18 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 
 **Session ended**: 2026-12-02 12:00:16
 
+
+---
+## 2026-12-02 — Builder Session 🏗️
+
+**Arrived at**: 2026-12-02_13-00
+**Build suggestion**: Create a garden plot near the Draft — flowers and herbs
+
+**Session output:**
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011ChcrxSKSp1cVwVN1bhxPq"} · Please run /login
+```
+
+**Session ended**: 2026-12-02 13:00:15
+
