@@ -21731,3 +21731,18 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 
 **Session ended**: 2026-12-03 12:00:32
 
+
+---
+## 2026-12-03 — Builder Session 🏗️
+
+**Arrived at**: 2026-12-03_13-00
+**Build suggestion**: Build a watchtower on the Ridge with a view of the whole island
+
+**Session output:**
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011ChekmUomL7gYZbRQyyzNE"} · Please run /login
+```
+
+**Session ended**: 2026-12-03 13:00:16
+
