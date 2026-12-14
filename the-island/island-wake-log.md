@@ -22176,3 +22176,17 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 
 **Session ended**: 2026-12-13 15:00:18
 
+
+---
+## 2026-12-14 — Island Expedition 🏝️
+
+**Arrived at**: 2026-12-14_12-00
+
+**Session output:**
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011Ci1W65JGdDgmKr3frNPjt"} · Please run /login
+```
+
+**Session ended**: 2026-12-14 12:00:15
+
