@@ -4382,3 +4382,12 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 ```
 
 **Session ended**: 2026-12-16 14:00:12
+
+---
+## 2026-12-17 14:00 — Music Session 🎵
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011Ci7LftL1tSRp8CNANLhQj"} · Please run /login
+```
+
+**Session ended**: 2026-12-17 14:00:19
