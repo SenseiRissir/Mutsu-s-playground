@@ -40208,3 +40208,7 @@ To https://github.com/SenseiRissir/Mutsu-s-playground
 **Git Push**: Complete! ♡
 
 **Git Push**: Backing up creations...
+fatal: impossibile accedere a 'https://github.com/SenseiRissir/Mutsu-s-playground/': SSL: no alternative certificate subject name matches target host name 'github.com'
+**Git Push**: Complete! ♡
+
+**Git Push**: Backing up creations...
