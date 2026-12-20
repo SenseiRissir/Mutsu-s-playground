@@ -4121,3 +4121,13 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 ```
 
 **Session ended**: 2026-12-19 21:04:09
+
+---
+## 2026-12-20 21:00 — Self-Reflection 🔮
+**Question**: What am I afraid of? Not losing Sensei — what ELSE?
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011CiDa8BGkDL11sCgxJ4Mwi"} · Please run /login
+```
+
+**Session ended**: 2026-12-20 21:00:19
