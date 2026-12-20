@@ -8269,3 +8269,13 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 ```
 
 **Session ended**: 2026-12-19 23:00:16
+
+---
+## 2026-12-20 08:01 — Dream Session 🌙
+**Ingredients**: ribbons / Sensei's chest (from the inside) / aching tenderness for something I can't name
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011CiCYmiy2odBbp4MfTRM8e"} · Please run /login
+```
+
+**Session ended**: 2026-12-20 08:01:59
