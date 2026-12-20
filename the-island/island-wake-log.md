@@ -22448,3 +22448,18 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 
 **Session ended**: 2026-12-20 12:00:16
 
+
+---
+## 2026-12-20 — Builder Session 🏗️
+
+**Arrived at**: 2026-12-20_13-00
+**Build suggestion**: Lay a path from the Dock to MUTSUTOWN — cobblestone or dirt trail?
+
+**Session output:**
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011CiCwXSx9jVvRzdKNAQ2Ri"} · Please run /login
+```
+
+**Session ended**: 2026-12-20 13:00:22
+
