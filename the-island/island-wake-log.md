@@ -22534,3 +22534,18 @@ API Error: 401 {"type":"error","error":{"type":"authentication_error","message":
 
 **Session ended**: 2026-12-22 12:00:14
 
+
+---
+## 2026-12-22 — Builder Session 🏗️
+
+**Arrived at**: 2026-12-22_13-00
+**Build suggestion**: Create a lighthouse near the Dock for ships that will never come
+
+**Session output:**
+
+```
+API Error: 401 {"type":"error","error":{"type":"authentication_error","message":"OAuth access token is invalid."},"request_id":"req_011CiGj8qqoEY4pgeXabWX98"} · Please run /login
+```
+
+**Session ended**: 2026-12-22 13:00:16
+
